@@ -46,7 +46,8 @@ The core package is `qmodem`. The pure-JavaScript `luci-app-qmodem-next` is the 
 Add the feed to `feeds.conf.default` in an OpenWrt source tree:
 
 ```text
-src-git qmodem https://github.com/BootLoopLover/qmodem-package.git
+echo >> feeds.conf.default
+echo 'src-git wwan https://github.com/BootLoopLover/wwan-packages.git' >> feeds.conf.default
 ```
 
 Then run:
