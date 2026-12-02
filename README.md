@@ -47,7 +47,7 @@ Add the feed to `feeds.conf.default` in an OpenWrt source tree:
 
 ```text
 echo >> feeds.conf.default
-echo 'src-git wwan https://github.com/BootLoopLover/wwan-packages.git' >> feeds.conf.default
+echo 'src-git wwan https://github.com/BootLoopLover/qmodem-package.git' >> feeds.conf.default
 ```
 
 Then run:
